@@ -10,7 +10,7 @@
 - E-mail: andrii.zhylienkov@nure.ua.
 - Ліцензія: MIT.
 - Репозиторій: https://github.com/NureZhylienkovAndrii/lab04-workbench
-- Посилання на архів: буде додано після публікації.
+- Посилання на архів: https://drive.google.com/file/d/1RtvRCyz6tRykcz0VCFGSqVQPX8KxqAXk/view?usp=sharing
 
 ## 2. Призначення
 
