@@ -1,0 +1,32 @@
+========== IMPORT REAL RUNS ==========
+ID=1 kind=kb status=success
+ID=2 kind=team status=approved
+
+========== HISTORY ==========
+ID=2 kind=team status=approved calls=3 tokens=7830 seconds=5.298 rating=None saved=0
+ID=1 kind=kb status=success calls=3 tokens=None seconds=3.7 rating=None saved=0
+
+========== METRICS ==========
+total_runs: 2
+kb_runs: 1
+team_runs: 1
+successful_runs: 2
+error_runs: 0
+total_llm_calls: 6
+total_embedding_calls: 2
+total_tokens: 7830
+measured_token_runs: 1
+avg_tokens: 7830.0
+avg_seconds: 4.4990000000000006
+avg_llm_calls: 3.0
+rated_runs: 0
+positive_ratings: 0
+negative_ratings: 0
+saved_runs: 0
+approved_team_runs: 1
+success_rate: 1.0
+positive_rate: None
+saved_rate: 0.0
+
+Storage smoke test: OK
+Additional API calls: 0

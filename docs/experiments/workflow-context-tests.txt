@@ -1,0 +1,16 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /home/zh24a/ai-agents/lab04-workbench/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/zh24a/ai-agents/lab04-workbench
+configfile: pyproject.toml
+plugins: anyio-4.16.0, asyncio-1.5.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collecting ... collected 5 items
+
+tests/test_workflow_context.py::test_context_in_workflow PASSED          [ 20%]
+tests/test_workflow_context.py::test_workflow_without_context PASSED     [ 40%]
+tests/test_workflow_context.py::test_workflow_retrieval_error PASSED     [ 60%]
+tests/test_workflow_context.py::test_invalid_request_skips_retrieval PASSED [ 80%]
+tests/test_workflow_context.py::test_report_contains_sources PASSED      [100%]
+
+============================== 5 passed in 2.16s ===============================

@@ -1,0 +1,52 @@
+========== CONFIGURATION ==========
+Database: /home/zh24a/ai-agents/lab04-workbench/data/workbench.sqlite3
+Session limit: 20
+Demo mode: False
+
+========== TABLE STRUCTURE ==========
+{'cid': 0, 'name': 'id', 'type': 'INTEGER', 'notnull': 0, 'dflt_value': None, 'pk': 1}
+{'cid': 1, 'name': 'created', 'type': 'TEXT', 'notnull': 1, 'dflt_value': None, 'pk': 0}
+{'cid': 2, 'name': 'kind', 'type': 'TEXT', 'notnull': 1, 'dflt_value': None, 'pk': 0}
+{'cid': 3, 'name': 'request', 'type': 'TEXT', 'notnull': 1, 'dflt_value': None, 'pk': 0}
+{'cid': 4, 'name': 'result', 'type': 'TEXT', 'notnull': 1, 'dflt_value': None, 'pk': 0}
+{'cid': 5, 'name': 'status', 'type': 'TEXT', 'notnull': 1, 'dflt_value': None, 'pk': 0}
+{'cid': 6, 'name': 'llm_calls', 'type': 'INTEGER', 'notnull': 1, 'dflt_value': '0', 'pk': 0}
+{'cid': 7, 'name': 'embedding_calls', 'type': 'INTEGER', 'notnull': 1, 'dflt_value': '0', 'pk': 0}
+{'cid': 8, 'name': 'tokens', 'type': 'INTEGER', 'notnull': 0, 'dflt_value': None, 'pk': 0}
+{'cid': 9, 'name': 'seconds', 'type': 'REAL', 'notnull': 1, 'dflt_value': '0', 'pk': 0}
+{'cid': 10, 'name': 'rating', 'type': 'INTEGER', 'notnull': 0, 'dflt_value': None, 'pk': 0}
+{'cid': 11, 'name': 'saved', 'type': 'INTEGER', 'notnull': 1, 'dflt_value': '0', 'pk': 0}
+{'cid': 12, 'name': 'saved_path', 'type': 'TEXT', 'notnull': 1, 'dflt_value': "''", 'pk': 0}
+{'cid': 13, 'name': 'error', 'type': 'TEXT', 'notnull': 1, 'dflt_value': "''", 'pk': 0}
+{'cid': 14, 'name': 'mode', 'type': 'TEXT', 'notnull': 1, 'dflt_value': None, 'pk': 0}
+
+========== INDEXES ==========
+{'seq': 0, 'name': 'idx_runs_mode_kind', 'unique': 0, 'origin': 'c', 'partial': 0}
+{'seq': 1, 'name': 'idx_runs_created', 'unique': 0, 'origin': 'c', 'partial': 0}
+
+========== INTEGRITY ==========
+ok
+
+========== INITIAL METRICS ==========
+total_runs: 0
+kb_runs: 0
+team_runs: 0
+successful_runs: 0
+error_runs: 0
+total_llm_calls: 0
+total_embedding_calls: 0
+total_tokens: None
+measured_token_runs: 0
+avg_tokens: None
+avg_seconds: None
+avg_llm_calls: None
+rated_runs: 0
+positive_ratings: 0
+negative_ratings: 0
+saved_runs: 0
+approved_team_runs: 0
+success_rate: None
+positive_rate: None
+saved_rate: None
+
+Database initialization: OK

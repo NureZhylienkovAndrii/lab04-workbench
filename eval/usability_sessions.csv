@@ -1,0 +1,10 @@
+participant,task,seconds,completed,errors,help_requests,comment
+R1,UC1,,,,,
+R1,UC2-UC3,,,,,
+R1,UC4,,,,,
+R2,UC1,,,,,
+R2,UC2-UC3,,,,,
+R2,UC4,,,,,
+R3,UC1,,,,,
+R3,UC2-UC3,,,,,
+R3,UC4,,,,,

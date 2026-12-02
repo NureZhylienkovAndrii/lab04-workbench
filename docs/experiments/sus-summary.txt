@@ -1,0 +1,61 @@
+{
+  "respondents": 3,
+  "individual_results": [
+    {
+      "respondent": "R1",
+      "answers": [
+        5,
+        1,
+        5,
+        1,
+        5,
+        1,
+        5,
+        1,
+        5,
+        1
+      ],
+      "score": 100.0
+    },
+    {
+      "respondent": "R2",
+      "answers": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "score": 50.0
+    },
+    {
+      "respondent": "R3",
+      "answers": [
+        4,
+        2,
+        4,
+        2,
+        4,
+        2,
+        4,
+        2,
+        4,
+        2
+      ],
+      "score": 75.0
+    }
+  ],
+  "mean": 75.0,
+  "median": 75.0,
+  "minimum": 50.0,
+  "maximum": 100.0,
+  "sample_std": 25.0,
+  "benchmark": 68,
+  "benchmark_difference": 7.0,
+  "above_benchmark": 2
+}

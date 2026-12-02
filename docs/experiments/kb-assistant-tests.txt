@@ -1,0 +1,25 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /home/zh24a/ai-agents/lab04-workbench/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/zh24a/ai-agents/lab04-workbench
+configfile: pyproject.toml
+plugins: anyio-4.16.0, asyncio-1.5.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collecting ... collected 14 items
+
+tests/test_kb_assistant.py::test_successful_answer PASSED                [  7%]
+tests/test_kb_assistant.py::test_source_uri PASSED                       [ 14%]
+tests/test_kb_assistant.py::test_unknown_citation_excluded PASSED        [ 21%]
+tests/test_kb_assistant.py::test_invalid_question PASSED                 [ 28%]
+tests/test_kb_assistant.py::test_long_question PASSED                    [ 35%]
+tests/test_kb_assistant.py::test_not_found PASSED                        [ 42%]
+tests/test_kb_assistant.py::test_unverified_answer PASSED                [ 50%]
+tests/test_kb_assistant.py::test_execution_limit PASSED                  [ 57%]
+tests/test_kb_assistant.py::test_api_error PASSED                        [ 64%]
+tests/test_sources.py::test_resolve_note PASSED                          [ 71%]
+tests/test_sources.py::test_ambiguous_note PASSED                        [ 78%]
+tests/test_sources.py::test_unicode_uri PASSED                           [ 85%]
+tests/test_sources.py::test_path_traversal PASSED                        [ 92%]
+tests/test_sources.py::test_missing_note PASSED                          [100%]
+
+============================== 14 passed in 1.20s ==============================

@@ -1,0 +1,31 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /home/zh24a/ai-agents/lab04-workbench/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/zh24a/ai-agents/lab04-workbench
+configfile: pyproject.toml
+plugins: anyio-4.16.0, asyncio-1.5.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collecting ... collected 20 items
+
+tests/test_ui.py::test_ui_initialization PASSED                          [  5%]
+tests/test_ui.py::test_ui_tabs PASSED                                    [ 10%]
+tests/test_ui.py::test_ui_knowledge_question PASSED                      [ 15%]
+tests/test_ui.py::test_ui_chat_persistence PASSED                        [ 20%]
+tests/test_ui.py::test_ui_clear_chat PASSED                              [ 25%]
+tests/test_ui.py::test_ui_team_generation PASSED                         [ 30%]
+tests/test_ui.py::test_ui_reviews PASSED                                 [ 35%]
+tests/test_ui.py::test_ui_priority_filter PASSED                         [ 40%]
+tests/test_ui.py::test_ui_csv_export PASSED                              [ 45%]
+tests/test_ui.py::test_ui_save_without_confirmation PASSED               [ 50%]
+tests/test_ui.py::test_ui_confirmed_save PASSED                          [ 55%]
+tests/test_ui.py::test_ui_unapproved_result PASSED                       [ 60%]
+tests/test_ui.py::test_ui_history_and_metrics PASSED                     [ 65%]
+tests/test_ui.py::test_ui_session_limit PASSED                           [ 70%]
+tests/test_ui.py::test_ui_missing_api_key PASSED                         [ 75%]
+tests/test_ui.py::test_ui_history_save_available PASSED                  [ 80%]
+tests/test_ui.py::test_ui_history_save_without_confirmation PASSED       [ 85%]
+tests/test_ui.py::test_ui_history_confirmed_save PASSED                  [ 90%]
+tests/test_ui.py::test_ui_history_saved_result PASSED                    [ 95%]
+tests/test_ui.py::test_ui_history_kb_save_unavailable PASSED             [100%]
+
+============================== 20 passed in 5.47s ==============================

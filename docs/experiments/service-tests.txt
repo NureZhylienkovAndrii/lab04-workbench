@@ -1,0 +1,37 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /home/zh24a/ai-agents/lab04-workbench/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/zh24a/ai-agents/lab04-workbench
+configfile: pyproject.toml
+plugins: anyio-4.16.0, asyncio-1.5.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collecting ... collected 26 items
+
+tests/test_service.py::test_service_initialization PASSED                [  3%]
+tests/test_service.py::test_ask_and_journal PASSED                       [  7%]
+tests/test_service.py::test_team_and_journal PASSED                      [ 11%]
+tests/test_service.py::test_progress_callback PASSED                     [ 15%]
+tests/test_service.py::test_session_limit PASSED                         [ 19%]
+tests/test_service.py::test_invalid_question PASSED                      [ 23%]
+tests/test_service.py::test_invalid_team_request PASSED                  [ 26%]
+tests/test_service.py::test_history_and_metrics PASSED                   [ 30%]
+tests/test_service.py::test_rating PASSED                                [ 34%]
+tests/test_service.py::test_invalid_rating PASSED                        [ 38%]
+tests/test_service.py::test_unknown_run PASSED                           [ 42%]
+tests/test_service.py::test_filter_cases PASSED                          [ 46%]
+tests/test_service.py::test_csv_export PASSED                            [ 50%]
+tests/test_service.py::test_history_export PASSED                        [ 53%]
+tests/test_service.py::test_kb_result_cannot_export_cases PASSED         [ 57%]
+tests/test_service.py::test_save_requires_confirmation PASSED            [ 61%]
+tests/test_service.py::test_confirmed_save PASSED                        [ 65%]
+tests/test_service.py::test_repeated_save_rejected PASSED                [ 69%]
+tests/test_service.py::test_existing_note_not_overwritten PASSED         [ 73%]
+tests/test_service.py::test_unapproved_result_cannot_save PASSED         [ 76%]
+tests/test_service.py::test_demo_mode_isolation PASSED                   [ 80%]
+tests/test_service.py::test_demo_without_runner PASSED                   [ 84%]
+tests/test_service.py::test_execution_error_logged PASSED                [ 88%]
+tests/test_service.py::test_save_compensation PASSED                     [ 92%]
+tests/test_service.py::test_non_ai_operations_do_not_consume_limit PASSED [ 96%]
+tests/test_service.py::test_new_session_has_own_limit PASSED             [100%]
+
+============================== 26 passed in 1.18s ==============================

@@ -1,0 +1,17 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /home/zh24a/ai-agents/lab04-workbench/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/zh24a/ai-agents/lab04-workbench
+configfile: pyproject.toml
+plugins: anyio-4.16.0, asyncio-1.5.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collecting ... collected 6 items
+
+tests/test_retrieval.py::test_relevant_context PASSED                    [ 16%]
+tests/test_retrieval.py::test_distance_filter PASSED                     [ 33%]
+tests/test_retrieval.py::test_empty_results PASSED                       [ 50%]
+tests/test_retrieval.py::test_retrieval_error PASSED                     [ 66%]
+tests/test_retrieval.py::test_markup_escaping PASSED                     [ 83%]
+tests/test_retrieval.py::test_source_metadata PASSED                     [100%]
+
+============================== 6 passed in 1.22s ===============================

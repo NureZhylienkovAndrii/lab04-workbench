@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /home/zh24a/ai-agents/lab04-workbench/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/zh24a/ai-agents/lab04-workbench
+configfile: pyproject.toml
+plugins: anyio-4.16.0, asyncio-1.5.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collecting ... collected 12 items
+
+tests/test_runner.py::test_successful_team_run PASSED                    [  8%]
+tests/test_runner.py::test_progress_callback PASSED                      [ 16%]
+tests/test_runner.py::test_node_sequence PASSED                          [ 25%]
+tests/test_runner.py::test_revision_loop PASSED                          [ 33%]
+tests/test_runner.py::test_rejected_request PASSED                       [ 41%]
+tests/test_runner.py::test_execution_metrics PASSED                      [ 50%]
+tests/test_runner.py::test_source_links PASSED                           [ 58%]
+tests/test_runner.py::test_workflow_error PASSED                         [ 66%]
+tests/test_runner.py::test_callback_error PASSED                         [ 75%]
+tests/test_runner.py::test_node_normalization PASSED                     [ 83%]
+tests/test_runner.py::test_complete_token_metrics PASSED                 [ 91%]
+tests/test_runner.py::test_incomplete_token_metrics PASSED               [100%]
+
+============================== 12 passed in 1.40s ==============================

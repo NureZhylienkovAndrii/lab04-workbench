@@ -1,0 +1,25 @@
+========== SOURCE ==========
+Run ID: 2
+Status: approved
+Test cases: 4
+
+========== TEST CASE EXPORT ==========
+test-cases-all.csv: rows=4, bytes=4154
+  TC-LENS-001 High Успішне визначення контуру лінзи на світлому фоні з чотирма затискачами
+  TC-LENS-002 High Визначення контуру лінзи зі зміною розміру
+  TC-LENS-003 Medium Обробка часткового перекриття контуру затискачами
+  TC-LENS-004 Low Поведінка системи за відсутності контрасту фону
+test-cases-high.csv: rows=2, bytes=2261
+  TC-LENS-001 High Успішне визначення контуру лінзи на світлому фоні з чотирма затискачами
+  TC-LENS-002 High Визначення контуру лінзи зі зміною розміру
+test-cases-medium.csv: rows=1, bytes=1124
+  TC-LENS-003 Medium Обробка часткового перекриття контуру затискачами
+test-cases-low.csv: rows=1, bytes=907
+  TC-LENS-004 Low Поведінка системи за відсутності контрасту фону
+
+========== HISTORY EXPORT ==========
+History rows: 2
+File: docs/experiments/artifacts/runs-initial.csv
+
+CSV export validation: OK
+Additional API calls: 0

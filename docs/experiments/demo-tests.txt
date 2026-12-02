@@ -1,0 +1,21 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /home/zh24a/ai-agents/lab04-workbench/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/zh24a/ai-agents/lab04-workbench
+configfile: pyproject.toml
+plugins: anyio-4.16.0, asyncio-1.5.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collecting ... collected 10 items
+
+tests/test_demo.py::test_demo_knowledge_answer PASSED                    [ 10%]
+tests/test_demo.py::test_demo_team_cases PASSED                          [ 20%]
+tests/test_demo.py::test_demo_progress PASSED                            [ 30%]
+tests/test_demo.py::test_demo_no_api_usage PASSED                        [ 40%]
+tests/test_demo.py::test_demo_deterministic PASSED                       [ 50%]
+tests/test_demo.py::test_demo_independent_results PASSED                 [ 60%]
+tests/test_demo.py::test_demo_service_without_key PASSED                 [ 70%]
+tests/test_demo.py::test_demo_export PASSED                              [ 80%]
+tests/test_demo.py::test_demo_save_blocked PASSED                        [ 90%]
+tests/test_demo.py::test_demo_rating_and_history PASSED                  [100%]
+
+======================== 10 passed, 1 warning in 1.45s =========================

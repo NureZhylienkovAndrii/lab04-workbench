@@ -1,0 +1,31 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /home/zh24a/ai-agents/lab04-workbench/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/zh24a/ai-agents/lab04-workbench
+configfile: pyproject.toml
+plugins: anyio-4.16.0, asyncio-1.5.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collecting ... collected 20 items
+
+tests/test_storage.py::test_database_initialization PASSED               [  5%]
+tests/test_storage.py::test_add_and_get_run PASSED                       [ 10%]
+tests/test_storage.py::test_unknown_run PASSED                           [ 15%]
+tests/test_storage.py::test_unicode_preservation PASSED                  [ 20%]
+tests/test_storage.py::test_unknown_tokens PASSED                        [ 25%]
+tests/test_storage.py::test_history_order PASSED                         [ 30%]
+tests/test_storage.py::test_history_filter PASSED                        [ 35%]
+tests/test_storage.py::test_demo_separation PASSED                       [ 40%]
+tests/test_storage.py::test_rating PASSED                                [ 45%]
+tests/test_storage.py::test_invalid_rating PASSED                        [ 50%]
+tests/test_storage.py::test_mark_saved PASSED                            [ 55%]
+tests/test_storage.py::test_cannot_save_unapproved PASSED                [ 60%]
+tests/test_storage.py::test_cannot_save_demo PASSED                      [ 65%]
+tests/test_storage.py::test_aggregate_metrics PASSED                     [ 70%]
+tests/test_storage.py::test_empty_metrics PASSED                         [ 75%]
+tests/test_storage.py::test_sql_injection_as_data PASSED                 [ 80%]
+tests/test_storage.py::test_invalid_kind PASSED                          [ 85%]
+tests/test_storage.py::test_database_constraints PASSED                  [ 90%]
+tests/test_storage.py::test_history_limit PASSED                         [ 95%]
+tests/test_storage.py::test_persistence PASSED                           [100%]
+
+============================== 20 passed in 0.06s ==============================

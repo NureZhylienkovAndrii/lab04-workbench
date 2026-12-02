@@ -1,0 +1,26 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /home/zh24a/ai-agents/lab04-workbench/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/zh24a/ai-agents/lab04-workbench
+configfile: pyproject.toml
+plugins: anyio-4.16.0, asyncio-1.5.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collecting ... collected 15 items
+
+tests/test_ui.py::test_ui_initialization PASSED                          [  6%]
+tests/test_ui.py::test_ui_tabs PASSED                                    [ 13%]
+tests/test_ui.py::test_ui_knowledge_question PASSED                      [ 20%]
+tests/test_ui.py::test_ui_chat_persistence PASSED                        [ 26%]
+tests/test_ui.py::test_ui_clear_chat PASSED                              [ 33%]
+tests/test_ui.py::test_ui_team_generation PASSED                         [ 40%]
+tests/test_ui.py::test_ui_reviews PASSED                                 [ 46%]
+tests/test_ui.py::test_ui_priority_filter PASSED                         [ 53%]
+tests/test_ui.py::test_ui_csv_export PASSED                              [ 60%]
+tests/test_ui.py::test_ui_save_without_confirmation PASSED               [ 66%]
+tests/test_ui.py::test_ui_confirmed_save PASSED                          [ 73%]
+tests/test_ui.py::test_ui_unapproved_result PASSED                       [ 80%]
+tests/test_ui.py::test_ui_history_and_metrics PASSED                     [ 86%]
+tests/test_ui.py::test_ui_session_limit PASSED                           [ 93%]
+tests/test_ui.py::test_ui_missing_api_key PASSED                         [100%]
+
+============================== 15 passed in 4.56s ==============================

@@ -1,0 +1,51 @@
+========== EXPERIMENTAL RUNS ==========
+EXP-01 ID=3 kind=kb status=success calls=3 embeddings=1 tokens=None seconds=4.216 rating=None saved=0 sources=2 cases=0
+EXP-02 ID=4 kind=kb status=success calls=6 embeddings=1 tokens=None seconds=16.052 rating=None saved=0 sources=3 cases=0
+EXP-03 ID=5 kind=kb status=success calls=3 embeddings=1 tokens=None seconds=6.9 rating=None saved=0 sources=2 cases=0
+EXP-04 ID=6 kind=kb status=success calls=3 embeddings=2 tokens=None seconds=3.727 rating=None saved=0 sources=4 cases=0
+EXP-05 ID=7 kind=kb status=not_found calls=2 embeddings=1 tokens=None seconds=2.049 rating=None saved=0 sources=0 cases=0
+EXP-06 ID=8 kind=team status=approved calls=3 embeddings=1 tokens=7551 seconds=5.276 rating=1 saved=0 sources=4 cases=4
+EXP-07 ID=9 kind=team status=approved calls=3 embeddings=1 tokens=7986 seconds=6.048 rating=None saved=0 sources=4 cases=5
+EXP-08 ID=10 kind=team status=approved calls=6 embeddings=1 tokens=20402 seconds=11.12 rating=None saved=0 sources=4 cases=7
+EXP-09 ID=11 kind=team status=approved calls=3 embeddings=1 tokens=5348 seconds=4.973 rating=None saved=0 sources=0 cases=4
+EXP-10 ID=12 kind=team status=approved calls=6 embeddings=1 tokens=16743 seconds=10.445 rating=None saved=0 sources=3 cases=7
+
+========== EXPERIMENT SUMMARY ==========
+Experimental runs: 10
+KB runs: 5
+Team runs: 5
+LLM calls: 38
+Embedding calls: 11
+Measured tokens: 58030
+Measured token runs: 5
+Total seconds: 70.806
+Mean seconds: 7.081
+Generated test cases: 27
+Rated runs: 1
+Positive ratings: 1
+Saved runs: 0
+
+========== OVERALL REAL METRICS ==========
+total_runs: 12
+kb_runs: 6
+team_runs: 6
+successful_runs: 11
+error_runs: 0
+total_llm_calls: 44
+total_embedding_calls: 13
+total_tokens: 65860
+measured_token_runs: 6
+avg_tokens: 10976.666666666666
+avg_seconds: 6.650333333333333
+avg_llm_calls: 3.6666666666666665
+rated_runs: 1
+positive_ratings: 1
+negative_ratings: 0
+saved_runs: 0
+approved_team_runs: 6
+success_rate: 0.9166666666666666
+positive_rate: 1.0
+saved_rate: 0.0
+
+CSV: eval/runs.csv
+Additional API calls: 0

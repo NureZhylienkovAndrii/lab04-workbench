@@ -1,0 +1,34 @@
+========== SAVED RUN ==========
+id: 8
+kind: team
+status: approved
+saved: 1
+saved_path: Inbox/Тестування виявлення подряпин.md
+rating: 1
+llm_calls: 3
+tokens: 7551
+
+========== METRICS ==========
+total_runs: 12
+kb_runs: 6
+team_runs: 6
+successful_runs: 11
+error_runs: 0
+total_llm_calls: 44
+total_embedding_calls: 13
+total_tokens: 65860
+measured_token_runs: 6
+avg_tokens: 10976.666666666666
+avg_seconds: 6.650333333333333
+avg_llm_calls: 3.6666666666666665
+rated_runs: 1
+positive_ratings: 1
+negative_ratings: 0
+saved_runs: 1
+approved_team_runs: 6
+success_rate: 0.9166666666666666
+positive_rate: 1.0
+saved_rate: 0.16666666666666666
+
+History saving validation: OK
+Additional API calls: 0

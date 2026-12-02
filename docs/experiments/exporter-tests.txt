@@ -1,0 +1,37 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /home/zh24a/ai-agents/lab04-workbench/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/zh24a/ai-agents/lab04-workbench
+configfile: pyproject.toml
+plugins: anyio-4.16.0, asyncio-1.5.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collecting ... collected 26 items
+
+tests/test_exporters.py::test_csv_encoding PASSED                        [  3%]
+tests/test_exporters.py::test_csv_columns PASSED                         [  7%]
+tests/test_exporters.py::test_csv_all_cases PASSED                       [ 11%]
+tests/test_exporters.py::test_csv_high_priority PASSED                   [ 15%]
+tests/test_exporters.py::test_csv_medium_priority PASSED                 [ 19%]
+tests/test_exporters.py::test_csv_empty_filter PASSED                    [ 23%]
+tests/test_exporters.py::test_invalid_priority PASSED                    [ 26%]
+tests/test_exporters.py::test_csv_multiline_steps PASSED                 [ 30%]
+tests/test_exporters.py::test_csv_formula_injection PASSED               [ 34%]
+tests/test_exporters.py::test_history_export PASSED                      [ 38%]
+tests/test_exporters.py::test_save_confirmed_note PASSED                 [ 42%]
+tests/test_exporters.py::test_confirmation_required PASSED               [ 46%]
+tests/test_exporters.py::test_unapproved_note PASSED                     [ 50%]
+tests/test_exporters.py::test_demo_note_rejected PASSED                  [ 53%]
+tests/test_exporters.py::test_note_no_overwrite PASSED                   [ 57%]
+tests/test_exporters.py::test_invalid_note_names[] PASSED                [ 61%]
+tests/test_exporters.py::test_invalid_note_names[../secret] PASSED       [ 65%]
+tests/test_exporters.py::test_invalid_note_names[folder/note] PASSED     [ 69%]
+tests/test_exporters.py::test_invalid_note_names[folder\\note] PASSED    [ 73%]
+tests/test_exporters.py::test_invalid_note_names[CON] PASSED             [ 76%]
+tests/test_exporters.py::test_invalid_note_names[NUL.txt] PASSED         [ 80%]
+tests/test_exporters.py::test_invalid_note_names[note?] PASSED           [ 84%]
+tests/test_exporters.py::test_invalid_note_names[note.] PASSED           [ 88%]
+tests/test_exporters.py::test_note_extension PASSED                      [ 92%]
+tests/test_exporters.py::test_empty_report PASSED                        [ 96%]
+tests/test_exporters.py::test_symbolic_inbox_rejected PASSED             [100%]
+
+============================== 26 passed in 1.76s ==============================

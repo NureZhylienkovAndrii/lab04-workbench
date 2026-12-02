@@ -1,0 +1,17 @@
+========== DEMO CONFIGURATION ==========
+API key available: False
+Mode: demo
+Database: /home/zh24a/ai-agents/lab04-workbench/data/demo.sqlite3
+Session limit: 20
+
+========== TABS ==========
+База знань
+Команда агентів
+Історія та метрики
+
+========== VALIDATION ==========
+Exceptions: 0
+Used runs: 0
+
+Demo application initialization: OK
+Additional API calls: 0

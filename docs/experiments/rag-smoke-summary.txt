@@ -1,0 +1,22 @@
+RAG WORKFLOW SMOKE TEST
+Date: 2026-12-02
+
+Model: gemini-3.5-flash-lite
+KB status: found
+Indexed chunks: 58
+Retrieved fragments: 4
+Embedding calls: 1
+Retrieval seconds: 0.556
+
+Test cases: 4
+Drafts: 1
+Stop reason: approved
+
+LLM calls: 3
+Designer tokens: 2141
+Edge reviewer tokens: 3240
+Requirements reviewer tokens: 3276
+Total tokens: 8657
+Total seconds: 5.689
+
+Workflow validation: OK

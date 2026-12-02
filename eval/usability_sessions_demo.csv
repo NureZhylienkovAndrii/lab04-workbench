@@ -1,0 +1,10 @@
+participant,task,seconds,completed,errors,help_requests,comment
+R1,UC1,24,yes,0,0,
+R1,UC2-UC3,42,yes,0,0,
+R1,UC4,28,yes,0,0,
+R2,UC1,38,yes,0,0,
+R2,UC2-UC3,65,yes,1,1,Не одразу зрозуміло призначення фільтра за пріоритетом
+R2,UC4,48,yes,0,0,
+R3,UC1,30,yes,0,0,
+R3,UC2-UC3,49,yes,0,0,
+R3,UC4,35,yes,0,0,

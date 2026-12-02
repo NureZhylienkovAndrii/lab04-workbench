@@ -1,0 +1,20 @@
+========== CONFIRMATION CHECK ==========
+Unconfirmed saving: BLOCKED
+
+========== CONFIRMED SAVING ==========
+Note: Inbox/Перевірка контуру лінзи.md
+Size: 8347 bytes
+
+========== OVERWRITE CHECK ==========
+Existing note overwrite: BLOCKED
+
+========== SAMPLE ==========
+docs/experiments/artifacts/sample-test-suite.md
+
+========== REAL JOURNAL ==========
+Saved: 0
+Saved path:
+
+Obsidian export validation: OK
+Real vault modifications: 0
+Additional API calls: 0
